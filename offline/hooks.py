@@ -160,7 +160,11 @@ app_license = "mit"
 # 		"offline.tasks.monthly"
 # 	],
 # }
-
+scheduler_events = {
+    "all": [
+        "offline.web_api.sync.run_sync"
+    ]
+}
 # Testing
 # -------
 
